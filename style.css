@@ -529,3 +529,15 @@ h2 {
     grid-template-columns: 1fr;
   }
 }
+/* === Tectonic Diagrams (Prevent Cropping & Match Editorial Theme) === */
+img[src*="boundary"],
+img[src*="subduction"],
+img[src*="convergent"] {
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 12px;
+  border: 1px solid #d9e4e8;
+}
+
